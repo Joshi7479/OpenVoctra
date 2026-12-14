@@ -1,4 +1,7 @@
 # OpenVoctra
+
+<img width="512" height="512" alt="ic_launcher-playstore" src="https://github.com/user-attachments/assets/a9169f91-4e8c-42ea-b9f0-24ebf791339b" />
+
 A basic, opensource Android vocabulary-trainer, with training and learn functions.
 
 I made this for my siblings which wanted a app like this without apps and with audio-feature.
