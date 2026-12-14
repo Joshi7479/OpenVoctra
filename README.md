@@ -1,5 +1,5 @@
 # OpenVoctra
-A basic, opensource Android vocavbulary-trainer, with training and learn functions.
+A basic, opensource Android vocabulary-trainer, with training and learn functions.
 
 I made this for my siblings which wanted a app like this without apps and with audio-feature.
 
